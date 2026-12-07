@@ -1,16 +1,15 @@
 ## Hi there 👋
+Hello I'm Zane. A Programmer located in Australia NSW Sydney. I have been coding since 2023. I yearn to develop a variety of complex game systems and the tools that work with them. 
+##Skills in Software and Languages
+  -C++
+  -Unreal Engine 5.4
+  -Visual Studio
+  -JetBrainz Rider
+  -Github
 
-<!--
-**Zannep/Zannep** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+##Notable Projects I Worked on
+Ashes Above
+https://youtu.be/j6VISdvJBcs
 
-Here are some ideas to get you started:
+  ## I Am looking for employment
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
